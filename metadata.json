@@ -1,0 +1,5 @@
+{
+  "name": "LoopMaster Video",
+  "description": "Una aplicación de video para crear bucles personalizados en la línea de tiempo, con control de reproducción y volumen.",
+  "requestFramePermissions": []
+}
